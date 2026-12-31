@@ -4,7 +4,7 @@
 
 **PT Prediction 0.9 · ABI 1 · Windows x64**
 
-Build for Windows x64 with C++20, the Windows SDK and `NOMINMAX`. Add the repository root to your include paths. Keep `include/` and `examples/` together. Obtain `PT_Prediction.os` separately from the author and enable it in the same process. This package ships the client and protocol only.
+Build for Windows x64 with C++20, the Windows SDK and `NOMINMAX`. Add the repository root to your include paths. Keep `include/` and `examples/` together. Download [PT_Prediction.os](https://github.com/MasonDiy/PT_Prediction_API/releases/download/v0.9.0/PT_Prediction.os) and enable it in the same process.
 
 ## 1. `simple_client`
 

@@ -4,7 +4,7 @@
 
 **PT Prediction 0.9 · ABI 1 · Windows x64**
 
-자, 딱 이것만 챙기면 된다! Windows x64에 C++20, Windows SDK 준비하고 `NOMINMAX` 정의해라. 저장소 맨 위 폴더를 헤더 검색 경로에 넣고 `include/`랑 `examples/`는 그대로 둬라. 여긴 클라이언트랑 통신 규격만 들어 있다. `PT_Prediction.os`는 만든 사람한테 따로 받아서 같은 프로세스에 켜 놔야 한데이.
+자, 딱 이것만 챙기면 된다! Windows x64에 C++20, Windows SDK 준비하고 `NOMINMAX` 정의해라. 저장소 맨 위 폴더를 헤더 검색 경로에 넣고 `include/`랑 `examples/`는 그대로 둬라. 여긴 클라이언트랑 통신 규격만 들어 있다. [PT_Prediction.os](https://github.com/MasonDiy/PT_Prediction_API/releases/download/v0.9.0/PT_Prediction.os) 내려받아서 같은 프로세스에 켜 놓으면 된데이!
 
 ## 1. `simple_client`
 

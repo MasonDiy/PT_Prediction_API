@@ -4,7 +4,7 @@
 
 **PT Prediction 0.9 · ABI 1 · Windows x64**
 
-Windows x64、C++20、Windows SDK を使用し、`NOMINMAX` を定義します。リポジトリのルートをインクルードパスに追加し、`include/` と `examples/` の配置を保ちます。作者から別途入手した `PT_Prediction.os` を同じプロセスで有効にしてください。公開範囲はクライアントと通信仕様のみです。
+Windows x64、C++20、Windows SDK を使用し、`NOMINMAX` を定義します。リポジトリのルートをインクルードパスに追加し、`include/` と `examples/` の配置を保ちます。[PT_Prediction.os](https://github.com/MasonDiy/PT_Prediction_API/releases/download/v0.9.0/PT_Prediction.os) をダウンロードし、同じプロセスで有効にしてください。
 
 ## 1. `simple_client`
 

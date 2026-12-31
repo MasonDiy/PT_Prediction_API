@@ -4,7 +4,7 @@
 
 **PT Prediction 0.9 · ABI 1 · Windows x64**
 
-在 Windows x64 上用 C++20 和 Windows SDK 编译，定义 `NOMINMAX`。将本仓库根目录加入包含路径，保留 `include/` 和 `examples/` 的相对结构。在同一进程加载并启用另行取得的 `PT_Prediction.os`。公开包仅含客户端和协议，运行时由作者单独提供。
+在 Windows x64 上用 C++20 和 Windows SDK 编译，定义 `NOMINMAX`。将本仓库根目录加入包含路径，保留 `include/` 和 `examples/` 的相对结构。在同一进程加载并启用 [PT_Prediction.os](https://github.com/MasonDiy/PT_Prediction_API/releases/download/v0.9.0/PT_Prediction.os)。
 
 ## 1. `simple_client`
 
